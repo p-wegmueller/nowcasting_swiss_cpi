@@ -1,0 +1,26 @@
+{
+    "id": "1E38A250",
+    "path": "~/2_Forschung/4_Projects/_inflation_NC_HFdata/_neu/_nowcasting_swiss_cpi/_50_oos_evaluation.R",
+    "project_path": "_50_oos_evaluation.R",
+    "type": "r_source",
+    "hash": "4200557289",
+    "contents": "",
+    "dirty": false,
+    "created": 1761044452960.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "3,19",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761044465,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761044464474,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,26 @@
+{
+    "id": "03618EFC",
+    "path": "~/2_Forschung/4_Projects/_inflation_NC_HFdata/_neu/_nowcasting_swiss_cpi/_30_oos_truevals_rt.R",
+    "project_path": "_30_oos_truevals_rt.R",
+    "type": "r_source",
+    "hash": "1766006002",
+    "contents": "",
+    "dirty": false,
+    "created": 1761044378928.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "27,69",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761044393,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761044392169,
+    "read_only": false,
+    "read_only_alternatives": []
+}

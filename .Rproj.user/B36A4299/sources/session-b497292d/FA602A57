@@ -1,0 +1,26 @@
+{
+    "id": "FA602A57",
+    "path": "~/2_Forschung/4_Projects/_inflation_NC_HFdata/_neu/_nowcasting_swiss_cpi/_35_oos_rf.R",
+    "project_path": "_35_oos_rf.R",
+    "type": "r_source",
+    "hash": "2132370044",
+    "contents": "",
+    "dirty": false,
+    "created": 1761044435342.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "2,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761044451,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761044450471,
+    "read_only": false,
+    "read_only_alternatives": []
+}

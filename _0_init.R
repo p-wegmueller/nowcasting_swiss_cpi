@@ -11,7 +11,7 @@ library(ggthemes)
 library(forecast)
 
 # EXPERIMENTAL -- USE WITH CARE
-library(dateutils) # remotes::install_github("p-wegmueller/dateutils")
+library(dateutils) # see folder /_packages for local installation
 library(RegTree) # remotes::install_github("p-wegmueller/RegTree")
 library(timemachine) # remotes::install_github("christophsax/timemachine")
 
